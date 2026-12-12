@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<network-security-config>
+    <!--
+      Producción (HTTPS) + pruebas locales (HTTP):
+      - Confía en los certificados del sistema para servidores HTTPS en producción.
+      - Permite HTTP local para pruebas en emulador (10.0.2.2), localhost y red LAN (192.168.x.x).
+      Nota: Para una publicación estricta en Google Play Store, cambia base-config
+      a cleartextTrafficPermitted="false" manteniendo el domain-config de pruebas locales.
+    -->
+    <base-config cleartextTrafficPermitted="true">
+        <trust-anchors>
+            <certificates src="system" />
+        </trust-anchors>
+    </base-config>
+
+    <domain-config cleartextTrafficPermitted="true">
+        <domain includeSubdomains="true">localhost</domain>
+        <domain includeSubdomains="true">127.0.0.1</domain>
+        <domain includeSubdomains="true">10.0.2.2</domain>
+    </domain-config>
+</network-security-config>

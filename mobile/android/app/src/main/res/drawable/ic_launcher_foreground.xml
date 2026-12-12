@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <!-- Billetera / Alcancía Finanzas Mamá -->
+    <path
+        android:fillColor="#FAF8F3"
+        android:pathData="M28,36 C28,32.69 30.69,30 34,30 L74,30 C77.31,30 80,32.69 80,36 L80,44 L66,44 C61.58,44 58,47.58 58,52 L58,56 C58,60.42 61.58,64 66,64 L80,64 L80,72 C80,75.31 77.31,78 74,78 L34,78 C30.69,78 28,75.31 28,72 Z" />
+    <!-- Broche lateral dorado -->
+    <path
+        android:fillColor="#F4C150"
+        android:pathData="M65,47 L82,47 C83.66,47 85,48.34 85,50 L85,58 C85,59.66 83.66,61 82,61 L65,61 C62.79,61 61,59.21 61,57 L61,51 C61,48.79 62.79,47 65,47 Z" />
+    <!-- Punto del broche -->
+    <path
+        android:fillColor="#0B6E4F"
+        android:pathData="M68,54 m-2.5,0 a2.5,2.5 0 1,0 5,0 a2.5,2.5 0 1,0 -5,0" />
+    <!-- Moneda / Detalle superior -->
+    <path
+        android:fillColor="#A7DEC8"
+        android:pathData="M35,38 L58,38 L58,41 L35,41 Z" />
+</vector>

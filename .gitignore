@@ -1,0 +1,14 @@
+﻿.env
+__pycache__/
+*.pyc
+.pytest_cache/
+backend/.venv/
+backend/*.db
+mobile/node_modules/
+mobile/dist/
+mobile/android/.gradle/
+mobile/android/.gradle-ci-home/
+mobile/android/build/
+mobile/android/app/build/
+mobile/android/captures/
+_encoding_test2.py
